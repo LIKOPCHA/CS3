@@ -1,0 +1,32 @@
+GITHUB BO‘YICHA 30 TA SAVOL
+
+1. GitHub nima va u nima maqsadda ishlatiladi?
+2. Git va GitHub o‘rtasidagi farq nimada?
+3. Repository (repozitoriy) nima?
+4. GitHub’da yangi repository qanday yaratiladi?
+5. Public va Private repository o‘rtasidagi farq nimada?
+6. README.md fayli nima uchun kerak?
+7. Commit nima?
+8. Commit message yozishda nimalarga e’tibor berish kerak?
+9. Branch nima va u nima uchun ishlatiladi?
+10. Main branch qanday vazifani bajaradi?
+11. Pull Request (PR) nima?
+12. Pull Request qanday maqsadda ochiladi?
+13. Merge nima?
+14. Merge conflict nima va u qachon yuzaga keladi?
+15. Issue nima va undan qanday foydalaniladi?
+16. Fork nima?
+17. Fork va Clone o‘rtasidagi farq nimada?
+18. GitHub’da faylni qanday yuklash mumkin?
+19. GitHub’da faylni brauzer orqali tahrirlash mumkinmi?
+20. .gitignore fayli nima uchun ishlatiladi?
+21. GitHub Pages nima?
+22. GitHub Actions qanday vazifani bajaradi?
+23. Star tugmasi nima uchun kerak?
+24. Watch funksiyasi qanday ishlaydi?
+25. GitHub’da boshqa foydalanuvchini repository’ga qanday taklif qilish mumkin?
+26. Repository’ni qanday qilib kompyuterga Clone qilish mumkin?
+27. git add buyrug‘i nima vazifani bajaradi?
+28. git push va git pull buyruqlari o‘rtasidagi farq nimada?
+29. GitHub’da loyiha tarixini qanday ko‘rish mumkin?
+30. GitHub’dan foydalanish dasturchilar uchun qanday foyda beradi?
